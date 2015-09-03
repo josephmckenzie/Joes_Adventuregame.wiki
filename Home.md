@@ -1,0 +1,3 @@
+                                      Welcome to the Joe's Adventure game(Title TBD) wiki!
+
+Hello and welcome to Joe's Adventure game (Tile TBD) I Just recently started learning programming using the Ruby programming language. A cpl weeks ago this cool cpl, who have a vast knowledge of the language wanted to teach the language to anyone around that wanted to learn it, and at NO cost to no one......Seems pretty cool so far
